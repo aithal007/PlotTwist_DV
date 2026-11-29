@@ -2,7 +2,7 @@
 Interactive demonstrator for the DAS732 A3 visual analytics workflow.
     python src/run_all.py      (once, to create outputs/ and data/processed/)
     streamlit run app.py
-Also runs in the browser (GitHub Pages) through stlite: see src/build_pages.py.
+Also runs in the browser (GitHub Pages) through stlite.
 
 Tabs follow the unrolled workflow: Workflow -> Data -> Iteration 1 (explore, mine, model) ->
 Feedback loop -> Iteration 2 (archetypes, models) -> Forecast & drift -> Answer

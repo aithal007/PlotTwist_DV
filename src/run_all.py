@@ -41,4 +41,3 @@ if __name__ == "__main__":
         print("\n" + "#" * 80 + f"\n# {name}\n" + "#" * 80)
         fn()
     print(f"\nAll done in {time.time() - t:.0f} s. Figures: images/, tables: outputs/")
-    print("Diagrams: python src/build_diagrams.py  (regenerates V0, W1-W3 with the new thumbnails)")
